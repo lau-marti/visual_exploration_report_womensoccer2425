@@ -1,0 +1,272 @@
+league,club_original,club_clean,has_valid_match
+A-League Women,Adelaide United,adelaide united,False
+A-League Women,Brisbane Roar,brisbane roar,False
+A-League Women,Canberra United,canberra united,False
+A-League Women,Central Coast Mariners,central coast mariners,False
+A-League Women,Melbourne City FC,melbourne city,False
+A-League Women,Melbourne Victory,melbourne victory,False
+A-League Women,Newcastle Jets FC,newcastle jets,False
+A-League Women,Perth Glory,perth glory,False
+A-League Women,Sydney FC,sydney,False
+A-League Women,Wellington Phoenix FC,wellington phoenix,False
+A-League Women,Western Sydney Wanderers,western sydney wanderers,False
+A-League Women,Western United FC,western united,False
+Adran Premier,Aberystwyth Town,aberystwyth town,False
+Adran Premier,Barry Town United,barry town united,False
+Adran Premier,Briton Ferry Llansawel,briton ferry llansawel,False
+Adran Premier,Cardiff City,cardiff city,False
+Adran Premier,Cardiff Metropolitan University,cardiff metropolitan university,False
+Adran Premier,Swansea City,swansea city,False
+Adran Premier,The New Saints,the new saints,False
+Adran Premier,Wrexham AFC,wrexham,False
+Besta deild kvenna,Breiðablik Kópavogur,breiablik kopavogur,False
+Besta deild kvenna,FH Hafnarfjörður,fh hafnarfjorur,False
+Besta deild kvenna,Fylkir Reykjavík,fylkir reykjavik,False
+Besta deild kvenna,Keflavík ÍF,keflavik if,False
+Besta deild kvenna,Þór/KA Akureyri,or ka akureyri,False
+Besta deild kvenna,Þróttur Reykjavík,rottur reykjavik,False
+Besta deild kvenna,UMF Stjarnan,umf stjarnan,False
+Besta deild kvenna,UMF Tindastóll,umf tindastoll,False
+Besta deild kvenna,Valur Reykjavík,valur reykjavik,False
+Besta deild kvenna,Víkingur Reykjavík,vikingur reykjavik,False
+Campeonato Nacional Feminino,SC Braga,braga,False
+Campeonato Nacional Feminino,Clube de Albergaria,clube albergaria,False
+Campeonato Nacional Feminino,CS Marítimo,cs maritimo,False
+Campeonato Nacional Feminino,Estoril Praia,estoril praia,False
+Campeonato Nacional Feminino,FC Famalicão,famalicao,False
+Campeonato Nacional Feminino,Racing Power FC,racing power,False
+Campeonato Nacional Feminino,SCU Torreense,scu torreense,False
+Campeonato Nacional Feminino,SF Damaiense,sf damaiense,False
+Campeonato Nacional Feminino,SL Benfica,sl benfica,False
+Campeonato Nacional Feminino,Sporting CP,sporting cp,False
+Campeonato Nacional Feminino,Valadares Gaia FC,valadares gaia,False
+Campeonato Nacional Feminino,Vilaverdense FC,vilaverdense,False
+Chinese Women's Super League,Beijing Jingtan,beijing jingtan,False
+Chinese Women's Super League,Changchun Dazhong Zhuoyue,changchun dazhong zhuoyue,False
+Chinese Women's Super League,Chongqing Yongchuan Chashanzhuhai,chongqing yongchuan chashanzhuhai,False
+Chinese Women's Super League,Guangdong,guangdong,False
+Chinese Women's Super League,Henan FC,henan,False
+Chinese Women's Super League,Jiangsu Yinhao,jiangsu yinhao,False
+Chinese Women's Super League,Qiongzhong,qiongzhong,False
+Chinese Women's Super League,Shaanxi Qinsheng,shaanxi qinsheng,False
+Chinese Women's Super League,Shandong Jinghua,shandong jinghua,False
+Chinese Women's Super League,Shanghai Shengli,shanghai shengli,False
+Chinese Women's Super League,Wuhan Jianghan University,wuhan jianghan university,False
+Chinese Women's Super League,Zhejiang Hangzhou,zhejiang hangzhou,False
+Czech Women's First League,1. FC Slovácko,1 slovacko,False
+Czech Women's First League,AC Sparta Praha,ac sparta praha,False
+Czech Women's First League,FK Pardubice,fk pardubice,False
+Czech Women's First League,Lokomotiva Brno H. H.,lokomotiva brno h h,False
+Czech Women's First League,FC Praha,praha,False
+Czech Women's First League,SK Slavia Praha,sk slavia praha,False
+Czech Women's First League,FC Slovan Liberec,slovan liberec,False
+Czech Women's First League,FC Viktoria Plzeň,viktoria plzen,False
+Deildin kvinnur,B36 Tórshavn,b36 torshavn,False
+Deildin kvinnur,HB Tórshavn,hb torshavn,False
+Deildin kvinnur,FC Hoyvík,hoyvik,False
+Deildin kvinnur,KÍ Klaksvík,ki klaksvik,False
+Deildin kvinnur,NSÍ Runavík,nsi runavik,False
+Deildin kvinnur,Skála ÍF,skala if,False
+Deildin kvinnur,TB/FC Suðuroy/Royn,tb suuroy royn,False
+Deildin kvinnur,Víkingur Gøta,vikingur gta,False
+Ekstraliga Kobiet,AP Gdańsk,ap gdansk,False
+Ekstraliga Kobiet,BTS Rekord Bielsko-Biała,bts rekord bielsko biaa,False
+Ekstraliga Kobiet,Czarni Sosnowiec,czarni sosnowiec,False
+Ekstraliga Kobiet,GKS Katowice,gks katowice,False
+Ekstraliga Kobiet,Górnik Lęczna,gornik leczna,False
+Ekstraliga Kobiet,KKP Stomilanki Olsztyn,kkp stomilanki olsztyn,False
+Ekstraliga Kobiet,KS Pogoń Tczew,ks pogon tczew,False
+Ekstraliga Kobiet,KS Skra Częstochowa,ks skra czestochowa,False
+Ekstraliga Kobiet,Pogoń Szczecin,pogon szczecin,False
+Ekstraliga Kobiet,Resovia Rzeszów,resovia rzeszow,False
+Ekstraliga Kobiet,Śląsk Wroclaw,slask wroclaw,False
+Ekstraliga Kobiet,UKS SMS Lódź,uks sms lodz,False
+Eredivisie Vrouwen,ADO Den Haag,ado den haag,False
+Eredivisie Vrouwen,AFC Ajax,ajax,False
+Eredivisie Vrouwen,AZ Alkmaar,az alkmaar,False
+Eredivisie Vrouwen,Excelsior Rotterdam,excelsior rotterdam,False
+Eredivisie Vrouwen,Feyenoord,feyenoord,False
+Eredivisie Vrouwen,Fortuna Sittard,fortuna sittard,False
+Eredivisie Vrouwen,SC Heerenveen,heerenveen,False
+Eredivisie Vrouwen,PEC Zwolle,pec zwolle,False
+Eredivisie Vrouwen,PSV Eindhoven,psv eindhoven,False
+Eredivisie Vrouwen,Telstar,telstar,False
+Eredivisie Vrouwen,FC Twente,twente,False
+Eredivisie Vrouwen,FC Utrecht,utrecht,False
+Frauen Bundesliga Austria,FC Blau-Weiß Linz / Kleinmünchen,blau wei linz kleinmunchen,False
+Frauen Bundesliga Austria,First Vienna FC 1894,first vienna 1894,False
+Frauen Bundesliga Austria,FK Austria Wien,fk austria wien,False
+Frauen Bundesliga Austria,LASK,lask,False
+Frauen Bundesliga Austria,SCR Altach,scr altach,False
+Frauen Bundesliga Austria,SK Sturm Graz,sk sturm graz,False
+Frauen Bundesliga Austria,SKN St. Pölten,skn st polten,False
+Frauen Bundesliga Austria,SPG FC Bergheim,spg bergheim,False
+Frauen Bundesliga Austria,SPG FC Lustenau / FC Dornbirn Ladies,spg lustenau dornbirn,False
+Frauen Bundesliga Austria,USV Neulengbach,usv neulengbach,False
+Kansallinen Liiga,Åland United,aland united,False
+Kansallinen Liiga,HJK,hjk,False
+Kansallinen Liiga,FC Honka,honka,False
+Kansallinen Liiga,HPS,hps,False
+Kansallinen Liiga,Ilves,ilves,False
+Kansallinen Liiga,JyPK,jypk,False
+Kansallinen Liiga,KuPS,kups,False
+Kansallinen Liiga,PK-35,pk 35,False
+Kansallinen Liiga,PK-35 Vantaa,pk 35 vantaa,False
+Kansallinen Liiga,PKKU,pkku,False
+Kvindeliga,AGF Kvindefodbold,agf kvindefodbold,False
+Kvindeliga,B.93 København,b 93 kbenhavn,False
+Kvindeliga,Brøndby IF,brndby if,False
+Kvindeliga,Fortuna Hjørring,fortuna hjrring,False
+Kvindeliga,HB Køge,hb kge,False
+Kvindeliga,Kolding IF,kolding if,False
+Kvindeliga,FC Nordsjælland,nordsjlland,False
+Kvindeliga,Odense Boldklub Q,odense boldklub q,False
+Lithuania Women's A Lyga,FK Banga Gargzdai,fk banga gargzdai,False
+Lithuania Women's A Lyga,FK Gintra,fk gintra,False
+Lithuania Women's A Lyga,FK Saned,fk saned,False
+Lithuania Women's A Lyga,FK TransINVEST,fk transinvest,False
+Lithuania Women's A Lyga,FC Hegelmann,hegelmann,False
+Lithuania Women's A Lyga,MFA Žalgiris-MRU,mfa zalgiris mru,False
+Montenegro Women's First League,FK Breznica,fk breznica,False
+Montenegro Women's First League,ŽFK Budućnost,zfk buducnost,False
+Montenegro Women's First League,ŽFK Cvetex,zfk cvetex,False
+Montenegro Women's First League,ŽFK Ekonomist,zfk ekonomist,False
+Montenegro Women's First League,ŽFK Gorica,zfk gorica,False
+Montenegro Women's First League,ŽFK Ilarion,zfk ilarion,False
+Montenegro Women's First League,ŽFK Mladost 2015,zfk mladost 2015,False
+Montenegro Women's First League,ŽFK Zora Spuž,zfk zora spuz,False
+Naiste Meistriliiga,JK Tabasalu,jk tabasalu,False
+Naiste Meistriliiga,JK Tallinna Kalev,jk tallinna kalev,False
+Naiste Meistriliiga,Põlva FC Lootos,polva lootos,False
+Naiste Meistriliiga,Saku Sporting,saku sporting,False
+Naiste Meistriliiga,Tallinna FC Ararat,tallinna ararat,False
+Naiste Meistriliiga,Tallinna FC Flora,tallinna flora,False
+Naiste Meistriliiga,Tartu JK Tammeka,tartu jk tammeka,False
+Naiste Meistriliiga,Viimsi MRJK,viimsi mrjk,False
+Női NB I,Astra HFC-Üllő,astra hfc ullo,False
+Női NB I,Diósgyöri VTK,diosgyori vtk,False
+Női NB I,ETO FC Győr,eto gyor,False
+Női NB I,Ferencvárosi TC,ferencvarosi tc,False
+Női NB I,Honvéd FC,honved,False
+Női NB I,Kész-St. Mihály FC,kesz st mihaly,False
+Női NB I,MTK Budapest,mtk budapest,False
+Női NB I,Pécsi MFC,pecsi mfc,False
+Női NB I,Puskás Akadémia FC,puskas akademia,False
+Női NB I,Soroksár SC,soroksar,False
+Női NB I,Szekszárdi WFC,szekszardi wfc,False
+Női NB I,Viktória FC Szombathely,viktoria szombathely,False
+Premijer Ženska Liga BiH,FK Sloboda Tuzla,fk sloboda tuzla,False
+Premijer Ženska Liga BiH,SFK 2000 Sarajevo,sfk 2000 sarajevo,False
+Premijer Ženska Liga BiH,SFK Libero Gorazde,sfk libero gorazde,False
+Premijer Ženska Liga BiH,ŽF/NK Emina,zf nk emina,False
+Premijer Ženska Liga BiH,ŽFK Leotar Trebinje,zfk leotar trebinje,False
+Premijer Ženska Liga BiH,ŽFK Radnik Bumerang,zfk radnik bumerang,False
+Premijer Ženska Liga BiH,ŽNK Iskra Bugojno,znk iskra bugojno,False
+Première Ligue France,AS Saint-Étienne,as saint etienne,False
+Première Ligue France,Dijon FCO,dijon fco,False
+Première Ligue France,EA Guingamp,ea guingamp,False
+Première Ligue France,FC Fleury 91,fleury 91,False
+Première Ligue France,Le Havre AC,le havre ac,False
+Première Ligue France,Montpellier HSC,montpellier hsc,False
+Première Ligue France,FC Nantes,nantes,False
+Première Ligue France,Olympique Lyonnais,olympique lyonnais,False
+Première Ligue France,Paris FC,paris,False
+Première Ligue France,Paris Saint-Germain,paris saint germain,False
+Première Ligue France,RC Strasbourg,rc strasbourg,False
+Première Ligue France,Stade de Reims,stade reims,False
+Russian Women's Super League,FK Chertanovo,fk chertanovo,False
+Russian Women's Super League,FK Dynamo Moskau,fk dynamo moskau,False
+Russian Women's Super League,FK Krasnodar,fk krasnodar,False
+Russian Women's Super League,FK Rostow,fk rostow,False
+Russian Women's Super League,FK Yenisey Krasnoyarsk,fk yenisey krasnoyarsk,False
+Russian Women's Super League,Krylja Sowetow Samara,krylja sowetow samara,False
+Russian Women's Super League,Lokomotive Moskau,lokomotive moskau,False
+Russian Women's Super League,Rubin Kazan,rubin kazan,False
+Russian Women's Super League,Ryazan VDV,ryazan vdv,False
+Russian Women's Super League,Spartak Moskau,spartak moskau,False
+Russian Women's Super League,Zenit St. Petersburg,zenit st petersburg,False
+Russian Women's Super League,ZSKA Moskau,zska moskau,False
+Russian Women's Super League,Zvezda-2005 Perm,zvezda 2005 perm,False
+Scottish Women's Premier League,Aberdeen FC,aberdeen,False
+Scottish Women's Premier League,Celtic FC,celtic,False
+Scottish Women's Premier League,Dundee United,dundee united,False
+Scottish Women's Premier League,Glasgow City FC,glasgow city,False
+Scottish Women's Premier League,Heart of Midlothian FC,heart of midlothian,False
+Scottish Women's Premier League,Hibernian FC,hibernian,False
+Scottish Women's Premier League,Montrose FC,montrose,False
+Scottish Women's Premier League,Motherwell FC,motherwell,False
+Scottish Women's Premier League,Partick Thistle FC,partick thistle,False
+Scottish Women's Premier League,Queen’s Park FC,queens park,False
+Scottish Women's Premier League,Rangers FC,rangers,False
+Scottish Women's Premier League,Spartans FC,spartans,False
+Swiss Women's Super League,KAA Gent,kaa gent,False
+Swiss Women's Super League,KRC Genk,krc genk,False
+Swiss Women's Super League,KVC Westerlo,kvc westerlo,False
+Swiss Women's Super League,Oud-Heverlee Leuven,oud heverlee leuven,False
+Swiss Women's Super League,RSCA Women,rsca,False
+Swiss Women's Super League,Standard de Liège,standard liege,False
+Swiss Women's Super League,SV Zulte Waregem,sv zulte waregem,False
+Swiss Women's Super League,Club YLA,yla,False
+Toppserien,Arna-Bjørnar Fotball,arna bjrnar fotball,False
+Toppserien,Åsane Fotball,asane fotball,False
+Toppserien,Kolbotn IL,kolbotn il,False
+Toppserien,Lillestrøm SK Kvinner,lillestrm sk kvinner,False
+Toppserien,Lyn Fotball,lyn fotball,False
+Toppserien,Røa IL,ra il,False
+Toppserien,Rosenborg BK ,rosenborg bk,False
+Toppserien,SK Brann,sk brann,False
+Toppserien,Stabæk Fotball Kvinner,stabk fotball kvinner,False
+Toppserien,Vålerenga Fotball,valerenga fotball,False
+Turkish Women's Super League,ABB FOMGET,abb fomget,False
+Turkish Women's Super League,Amed SF,amed sf,False
+Turkish Women's Super League,Beşiktaş,besiktas,False
+Turkish Women's Super League,Beylerbeyi SK,beylerbeyi sk,False
+Turkish Women's Super League,Bornova Hitabspor,bornova hitabspor,False
+Turkish Women's Super League,Cekmekoy Bilgidoga Sportif,cekmekoy bilgidoga sportif,False
+Turkish Women's Super League,Fatih Vatanspor,fatih vatanspor,False
+Turkish Women's Super League,Fenerbahçe,fenerbahce,False
+Turkish Women's Super League,Galatasaray,galatasaray,False
+Turkish Women's Super League,Gaziantep ALG Spor,gaziantep alg spor,False
+Turkish Women's Super League,Hakkarigücüspor,hakkarigucuspor,False
+Turkish Women's Super League,Trabzonspor,trabzonspor,False
+Turkish Women's Super League,Unye Kadin FK,unye kadin fk,False
+Ukrainian Women's League,Dnipro-1,dnipro 1,False
+Ukrainian Women's League,EMS-Podillya,ems podillya,False
+Ukrainian Women's League,FC Kolos Kovalivka,kolos kovalivka,False
+Ukrainian Women's League,Kryvbas Kryvyi Rih,kryvbas kryvyi rih,False
+Ukrainian Women's League,FC Ladomyr,ladomyr,False
+Ukrainian Women's League,Metalist 1925,metalist 1925,False
+Ukrainian Women's League,Obolon Kyiv,obolon kyiv,False
+Ukrainian Women's League,FC Polisya,polisya,False
+Ukrainian Women's League,SeaSters WFC,seasters wfc,False
+Ukrainian Women's League,Shakhtar Donetsk,shakhtar donetsk,False
+Ukrainian Women's League,FC Vorskla Poltava,vorskla poltava,False
+Ukrainian Women's League,WFC Pantery Uman,wfc pantery uman,False
+WK League,Changnyeong WFC,changnyeong wfc,False
+WK League,Gyeongju KHNP WFC,gyeongju khnp wfc,False
+WK League,Hwacheon KSPO WFC,hwacheon kspo wfc,False
+WK League,Incheon Hyundai Steel Red Angels WFC,incheon hyundai steel red angels wfc,False
+WK League,Munkyung Sangmu WFC,munkyung sangmu wfc,False
+WK League,Sejong Sportstoto WFC,sejong sportstoto wfc,False
+WK League,Seoul City WFC,seoul city wfc,False
+WK League,Suwon FC Women,suwon,False
+Women's Premier Division Ireland,Athlone Town,athlone town,False
+Women's Premier Division Ireland,Bohemians,bohemians,False
+Women's Premier Division Ireland,Cork City,cork city,False
+Women's Premier Division Ireland,DLR Waves,dlr waves,False
+Women's Premier Division Ireland,Galway United,galway united,False
+Women's Premier Division Ireland,Peamount United,peamount united,False
+Women's Premier Division Ireland,Shamrock Rovers,shamrock rovers,False
+Women's Premier Division Ireland,Shelbourne,shelbourne,False
+Women's Premier Division Ireland,Sligo Rovers,sligo rovers,False
+Women's Premier Division Ireland,Treaty United,treaty united,False
+Women's Premier Division Ireland,Wexford FC,wexford,False
+Women's Premiership Northern Ireland,Cliftonville,cliftonville,False
+Women's Premiership Northern Ireland,Crusaders Strikers,crusaders strikers,False
+Women's Premiership Northern Ireland,Derry City,derry city,False
+Women's Premiership Northern Ireland,Glentoran,glentoran,False
+Women's Premiership Northern Ireland,Larne FC,larne,False
+Women's Premiership Northern Ireland,Linfield FC,linfield,False
+Women's Premiership Northern Ireland,Lisburn Ladies,lisburn,False
+Women's Premiership Northern Ireland,Lisburn Rangers,lisburn rangers,False
+Women's Premiership Northern Ireland,Mid Ulster Ladies,mid ulster,False

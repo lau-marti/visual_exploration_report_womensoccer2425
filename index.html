@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Informe visual exploratorio · Fútbol femenino 2024/2025</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+
+<body>
+  <nav>
+    <div class="nav-brand">Fútbol femenino · mercado 24/25</div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <div class="eyebrow">Informe interactivo · temporada 2024/2025</div>
+      <h1>Valor de mercado en el fútbol femenino</h1>
+      <p>
+        Este informe analiza jugadoras de primeras divisiones femeninas en la temporada 2024/2025.
+        El objetivo es entender dónde se concentra el valor de mercado, qué perfiles destacan,
+        dónde faltan datos y si los equipos más valiosos también rinden mejor.
+      </p>
+
+      <div class="kpis">
+        <div class="kpi"><div class="num" id="kpi-total-players">—</div><div class="txt">jugadoras analizadas</div></div>
+        <div class="kpi"><div class="num" id="kpi-total-leagues">—</div><div class="txt">ligas analizadas</div></div>
+        <div class="kpi"><div class="num" id="kpi-coverage">—</div><div class="txt">con valor de mercado</div></div>
+        <div class="kpi"><div class="num" id="kpi-top-value">—</div><div class="txt" id="kpi-top-player">máximo valor individual</div></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="section-nav">
+    <a href="#liga"><strong>1</strong><span>Valor por liga</span></a>
+    <a href="#perfil"><strong>2</strong><span>Perfil de jugadoras</span></a>
+    <a href="#cobertura"><strong>3</strong><span>Datos disponibles</span></a>
+    <a href="#rendimiento"><strong>4</strong><span>Rendimiento</span></a>
+    <a href="#top"><strong>5</strong><span>Top jugadoras</span></a>
+  </div>
+
+  <main class="wrap">
+    <section id="liga">
+      <div class="section-title">
+        <div class="question">Pregunta</div>
+        <h2>1. ¿Qué ligas concentran más valor?</h2>
+        <p class="lead">Primero miramos las ligas. Este gráfico muestra qué competiciones acumulan más valor de mercado. También puedes filtrar por posición.</p>
+      </div>
+
+      <div class="panel">
+        <div class="filters">
+          <label for="leagueValuePosition">Posición</label>
+          <select id="leagueValuePosition"></select>
+          <label for="leagueValueMetric">Métrica</label>
+          <select id="leagueValueMetric">
+            <option value="total" selected>Valor total</option>
+            <option value="median">Valor mediano</option>
+          </select>
+        </div>
+
+        <div class="scroll-chart"><div id="leagueValueChart" class="chart"></div></div>
+        <div class="note">El valor total muestra qué ligas acumulan más mercado. El valor mediano permite comparar mejor una jugadora típica de cada liga.</div>
+      </div>
+    </section>
+
+    <section id="perfil">
+      <div class="section-title">
+        <div class="question">Pregunta</div>
+        <h2>2. ¿Qué perfil tienen las jugadoras más valoradas?</h2>
+        <p class="lead">Puedes cambiar la lente para ver el valor según edad, altura, posición en el campo o pie dominante.</p>
+      </div>
+
+      <div class="panel">
+        <div class="filters">
+          <label for="profileLeague">Liga</label>
+          <select id="profileLeague"></select>
+          <label for="profileLens">Lente</label>
+          <select id="profileLens">
+            <option value="position" selected>Posición en el campo</option>
+            <option value="age">Edad</option>
+            <option value="height">Altura</option>
+            <option value="foot">Pie dominante</option>
+          </select>
+          <label for="profileScale">Escala</label>
+          <select id="profileScale">
+            <option value="log" selected>Logarítmica</option>
+            <option value="linear">Normal</option>
+          </select>
+        </div>
+
+        <div class="insight">La escala logarítmica ayuda porque hay pocas jugadoras con valores muy altos y muchas con valores bajos.</div>
+        <div id="profileChart" class="chart"></div>
+      </div>
+    </section>
+
+    <section id="cobertura">
+      <div class="section-title">
+        <div class="question">Pregunta</div>
+        <h2>3. ¿Dónde faltan datos de valor de mercado?</h2>
+        <p class="lead">No todas las jugadoras tienen valor de mercado. Esta falta de datos puede indicar menor visibilidad o menos información disponible.</p>
+      </div>
+
+      <div class="panel">
+        <div class="filters">
+          <label for="coverageLens">Ver cobertura por</label>
+          <select id="coverageLens">
+            <option value="league_bio" selected>Liga</option>
+            <option value="position_class">Posición</option>
+            <option value="age_group">Edad</option>
+            <option value="foot_group">Pie dominante</option>
+          </select>
+          <label for="coverageMode">Orden</label>
+          <select id="coverageMode">
+            <option value="low" selected>Menor cobertura</option>
+            <option value="high">Mayor cobertura</option>
+          </select>
+        </div>
+
+        <div class="scroll-chart"><div id="coverageChart" class="chart"></div></div>
+        <div class="note">Menos cobertura no significa menos calidad. Solo significa que hay menos jugadoras con valor de mercado registrado.</div>
+      </div>
+    </section>
+
+    <section id="rendimiento">
+      <div class="section-title">
+        <div class="question">Pregunta</div>
+        <h2>4. ¿Los equipos con más valor total rinden mejor?</h2>
+        <p class="lead">Cada punto es un equipo. Se usa el valor total de mercado de sus jugadoras con dato disponible para aproximar la potencia económica de la plantilla.</p>
+      </div>
+
+      <div class="panel">
+        <div class="filters">
+          <label for="teamLeague">Liga</label>
+          <select id="teamLeague"></select>
+          <label for="teamLens">Rendimiento</label>
+          <select id="teamLens">
+            <option value="position" selected>Clasificación final</option>
+            <option value="ppg">Puntos por partido</option>
+          </select>
+          <label for="teamScale">Escala</label>
+          <select id="teamScale">
+            <option value="log" selected>Logarítmica</option>
+            <option value="linear">Normal</option>
+          </select>
+        </div>
+
+        <div id="teamChart" class="chart"></div>
+        <div class="note">El valor total se calcula solo con jugadoras que tienen valor de mercado disponible, así que debe leerse como una aproximación.</div>
+      </div>
+    </section>
+
+    <section id="top">
+      <div class="section-title">
+        <div class="question">Ranking</div>
+        <h2>5. ¿Quiénes son las jugadoras más valoradas?</h2>
+        <p class="lead">Estas tarjetas muestran las jugadoras con mayor valor de mercado según los filtros seleccionados.</p>
+      </div>
+
+      <div class="panel">
+        <div class="filters">
+          <label for="topLeague">Liga</label>
+          <select id="topLeague"></select>
+          <label for="topPosition">Posición</label>
+          <select id="topPosition"></select>
+        </div>
+        <div id="topPlayersCards" class="topcards"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="conclusion">
+        <h2>Conclusiones</h2>
+
+        <div class="conclusion-list">
+          <article>
+            <strong>1</strong>
+            <div>
+              <h3>El valor se concentra en pocas ligas</h3>
+              <p>
+                No todas las competiciones tienen el mismo peso en el mercado. Algunas ligas acumulan mucho más valor
+                porque reúnen más jugadoras valoradas o porque sus jugadoras tienen valores medianos más altos.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <strong>2</strong>
+            <div>
+              <h3>La falta de datos también es información</h3>
+              <p>
+                Muchas jugadoras no tienen valor de mercado asignado. Esto no significa que tengan menos nivel,
+                sino que pueden tener menos visibilidad o menos seguimiento dentro de las bases de datos disponibles.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <strong>3</strong>
+            <div>
+              <h3>El valor del equipo ayuda a leer el rendimiento, pero no lo explica todo</h3>
+              <p>
+                Los equipos con mayor valor estimado suelen aparecer mejor posicionados en algunas ligas, pero el gráfico
+                no demuestra causalidad. El valor de mercado es solo una parte del contexto competitivo.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p class="final-thought">
+          En resumen: este informe sirve para explorar dónde está el valor, qué perfiles aparecen más visibles
+          y qué partes del fútbol femenino todavía quedan menos cubiertas por los datos.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <article class="footer-card">
+          <h3>Dataset principal</h3>
+          <p>Base de datos utilizada: <em>Soccerdonna - Women's Football Player Database</em>, publicada en Kaggle por Ekrem Bayar.</p>
+          <a href="https://www.kaggle.com/datasets/ekrembayar/soccerdonna-women-football-player-database" target="_blank" rel="noopener noreferrer">Ver dataset original</a>
+        </article>
+        <article class="footer-card">
+          <h3>Dataset complementario</h3>
+          <p>Se ha creado un dataset propio con clasificación final, puntos y partidos jugados de algunas ligas.</p>
+        </article>
+        <article class="footer-card">
+          <h3>Ámbito del análisis</h3>
+          <p>Temporada 2024/2025. Primeras divisiones femeninas incluidas en el dataset original.</p>
+        </article>
+        <article class="footer-card">
+          <h3>Autoría y uso</h3>
+          <p>
+            Visualización, limpieza e integración de datos elaboradas por 
+            <strong>Laura Martí Enseñat</strong>. Proyecto académico de visualización de datos, publicado bajo licencia MIT.
+          </p>
+        </article>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

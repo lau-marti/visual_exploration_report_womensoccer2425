@@ -1,0 +1,85 @@
+league_id,league,first_division,country,canonical_league,valid
+DEN2,1. Division,FALSE,Denmark,Denmark Division 2,FALSE
+NOR2,1. Divisjon,FALSE,Norway,Norway Division 2,FALSE
+ISL2,1. deild kvenna,FALSE,Iceland,Iceland Division 2,FALSE
+CZE1,1. liga žen,TRUE,Czech Republic,Czech Women's First League,TRUE
+1ZFL,1. ŽFL,TRUE,Montenegro,Montenegro Women's First League,TRUE
+BL2,2. Bundesliga,FALSE,Germany,Germany 2. Bundesliga,FALSE
+A2,2. Frauen Bundesliga,FALSE,Austria,Austria 2. Bundesliga,FALSE
+CZE2,2. liga žen,FALSE,Czech Republic,Czech Women's Second League,FALSE
+LIT1,A Lyga,TRUE,Lithuania,Lithuania Women's A Lyga,TRUE
+WL,A-League Women,TRUE,Australia,A-League Women,TRUE
+CYM1,Adran Premier,TRUE,Wales,Adran Premier,TRUE
+ISL1,Besta deild kvenna,TRUE,Iceland,Besta deild kvenna,TRUE
+BRA1,Brasileirão Feminino,TRUE,Brazil,Brasileirão Feminino,TRUE
+BL1,Bundesliga,TRUE,Germany,Frauen Bundesliga Germany,TRUE
+LNF,Campeonato Nacional Feminino,TRUE,Portugal,Campeonato Nacional Feminino,TRUE
+CWFL,Chinese Women’s Football League,FALSE,China,China Women's Second Division,FALSE
+CWSL,Chinese Women’s Super League,TRUE,China,Chinese Women's Super League,TRUE
+SWE1,Damallsvenskan,TRUE,Sweden,Damallsvenskan,TRUE
+FAR1,Deildin kvinnur,TRUE,Faroe Islands,Deildin kvinnur,TRUE
+DV1M,Division 1 Mellersta,FALSE,Sweden,Sweden Division 1 Mellersta,FALSE
+DV1N,Division 1 Norra,FALSE,Sweden,Sweden Division 1 Norra,FALSE
+DV1S,Division 1 Södra,FALSE,Sweden,Sweden Division 1 Södra,FALSE
+PL1,Ekstraliga,TRUE,Poland,Ekstraliga Kobiet,TRUE
+SWE2,Elitettan,FALSE,Sweden,Elitettan,FALSE
+Ered,Eredivisie Vrouwen,TRUE,Netherlands,Eredivisie Vrouwen,TRUE
+A1,Frauen Bundesliga,TRUE,Austria,Frauen Bundesliga Austria,TRUE
+ATFL,Future League,FALSE,Austria,Austria Future League,FALSE
+HHOL,Hamburg Oberliga,FALSE,Germany,Hamburg Oberliga,FALSE
+OHE5,Hessenliga,FALSE,Germany,Hessenliga,FALSE
+TUR1,Kadın Futbol Süper Ligi,TRUE,Turkey,Turkish Women's Super League,TRUE
+Nais,Kansallinen Liiga,TRUE,Finland,Kansallinen Liiga,TRUE
+3FL,Kvindeliga,TRUE,Denmark,Kvindeliga,TRUE
+MXAP,Liga MX Apertura,TRUE,Mexico,Liga MX Femenil,TRUE
+MRL1,Mittelrheinliga,FALSE,Germany,Mittelrheinliga,FALSE
+MOGA,Molodezhnaya Liga Gruppa A,FALSE,Russia,Russian Youth League A,FALSE
+MOGB,Molodezhnaya Liga Gruppa B,FALSE,Russia,Russian Youth League B,FALSE
+MOGC,Molodezhnaya Liga Gruppa C,FALSE,Russia,Russian Youth League C,FALSE
+MOGD,Molodezhnaya Liga Gruppa D,FALSE,Russia,Russian Youth League D,FALSE
+MOGE,Molodezhnaya Liga Gruppa E,FALSE,Russia,Russian Youth League E,FALSE
+NWSL,NWSL,TRUE,United States,NWSL,TRUE
+EST1,Naiste Meistriliiga,TRUE,Estonia,Naiste Meistriliiga,TRUE
+NYKK,Naisten Ykkönen,FALSE,Finland,Naisten Ykkönen,FALSE
+SUI2,Nationalliga B,FALSE,Switzerland,Swiss Nationalliga B,FALSE
+NRL1,Niederrheinliga,FALSE,Germany,Niederrheinliga,FALSE
+UNG1,Női NB I,TRUE,Hungary,Női NB I,TRUE
+OLBW,Oberliga Baden-Württemberg,FALSE,Germany,Oberliga Baden-Württemberg,FALSE
+OLN,Oberliga Niedersachsen Ost,FALSE,Germany,Oberliga Niedersachsen Ost,FALSE
+OLNW,Oberliga Niedersachsen West,FALSE,Germany,Oberliga Niedersachsen West,FALSE
+OLSH,Oberliga Schleswig-Holstein,FALSE,Germany,Oberliga Schleswig-Holstein,FALSE
+UKR2,Persha Liga A,FALSE,Ukraine,Ukrainian Second League A,FALSE
+UKRB,Persha Liga B,FALSE,Ukraine,Ukrainian Second League B,FALSE
+LT2,Pirma Lyga,FALSE,Lithuania,Pirma Lyga,FALSE
+BIH1,Premijer Ženska Liga BiH,TRUE,Bosnia and Herzegovina,Premijer Ženska Liga BiH,TRUE
+DAN1,Première Ligue,TRUE,France,Première Ligue France,TRUE
+ESP1,Primera División Femenina,TRUE,Spain,Liga F,TRUE
+ESPR,Primera Federación,FALSE,Spain,Primera Federación,FALSE
+RL1,Regionalliga Nord,FALSE,Germany,Regionalliga Nord,FALSE
+RL2,Regionalliga Nordost,FALSE,Germany,Regionalliga Nordost,FALSE
+RL5,Regionalliga Süd,FALSE,Germany,Regionalliga Süd,FALSE
+RL4,Regionalliga Südwest,FALSE,Germany,Regionalliga Südwest,FALSE
+RL3,Regionalliga West,FALSE,Germany,Regionalliga West,FALSE
+SWPL,SWPL 1,TRUE,Scotland,Scottish Women's Premier League,TRUE
+SWP2,SWPL 2,FALSE,Scotland,Scottish Women's Premier League 2,FALSE
+FRD2,Seconde Ligue,FALSE,France,Seconde Ligue,FALSE
+ES31,Segunda Federación Grupo Norte,FALSE,Spain,Segunda Federación Norte,FALSE
+ES32,Segunda Federación Grupo Sur,FALSE,Spain,Segunda Federación Sur,FALSE
+IT1,Serie A,TRUE,Italy,Serie A Femminile,TRUE
+IT2,Serie B,FALSE,Italy,Serie B Femminile,FALSE
+SLV,Super League,TRUE,Switzerland,Swiss Women's Super League,TRUE
+RUS1,Superliga,TRUE,Russia,Russian Women's Super League,TRUE
+T18K,T18 SM-karsinta - Lohko A,FALSE,Finland,Finland U18 Group A,FALSE
+T18B,T18 SM-karsinta - Lohko B,FALSE,Finland,Finland U18 Group B,FALSE
+NOR1,Toppserien,TRUE,Norway,Toppserien,TRUE
+VSW,Verbandsliga Südwest,FALSE,Germany,Verbandsliga Südwest,FALSE
+JAPW,WE League,TRUE,Japan,WE League,TRUE
+KOR1,WK League,TRUE,South Korea,WK League,TRUE
+WL1,Westfalenliga,FALSE,Germany,Westfalenliga,FALSE
+WFLL,Wiener Frauen-Landesliga,FALSE,Austria,Wiener Frauen-Landesliga,FALSE
+ENG2,Women’s Championship,FALSE,England,Women's Championship,TRUE
+UWL,Women’s League,True,Ukraine,Ukrainian Women's League,TRUE
+IRL1,Women’s Premier Division,True,Ireland,Women's Premier Division Ireland,TRUE
+NIR1,Women’s Premiership,True,Northern Ireland,Women's Premiership Northern Ireland,TRUE
+ENG1,Women’s Super League,True,England,Women's Super League England,TRUE
+SUI1,Women’s Super League,False,Switzerland,Women's Super League Switzerland,FALSE

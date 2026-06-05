@@ -1,0 +1,49 @@
+dimension,category,total_players,players_with_value,coverage_pct
+league_bio,A-League Women,264,17,6.44
+league_bio,Adran Premier,174,2,1.15
+league_bio,Besta deild kvenna,289,20,6.92
+league_bio,Brasileirão Feminino,517,7,1.35
+league_bio,Campeonato Nacional Feminino,308,38,12.34
+league_bio,Chinese Women's Super League,400,6,1.5
+league_bio,Czech Women's First League,202,5,2.48
+league_bio,Damallsvenskan,325,306,94.15
+league_bio,Deildin kvinnur,205,0,0.0
+league_bio,Ekstraliga Kobiet,333,2,0.6
+league_bio,Eredivisie Vrouwen,278,27,9.71
+league_bio,Frauen Bundesliga Austria,234,174,74.36
+league_bio,Frauen Bundesliga Germany,319,317,99.37
+league_bio,Kansallinen Liiga,247,3,1.21
+league_bio,Kvindeliga,198,23,11.62
+league_bio,Liga F,345,296,85.8
+league_bio,Liga MX Femenil,510,20,3.92
+league_bio,Lithuania Women's A Lyga,147,2,1.36
+league_bio,Montenegro Women's First League,142,0,0.0
+league_bio,NWSL,383,357,93.21
+league_bio,Naiste Meistriliiga,183,0,0.0
+league_bio,Női NB I,315,2,0.63
+league_bio,Premijer Ženska Liga BiH,154,0,0.0
+league_bio,Première Ligue France,278,214,76.98
+league_bio,Russian Women's Super League,312,3,0.96
+league_bio,Scottish Women's Premier League,274,15,5.47
+league_bio,Serie A Femminile,266,259,97.37
+league_bio,Swiss Women's Super League,196,17,8.67
+league_bio,Toppserien,242,35,14.46
+league_bio,Turkish Women's Super League,345,17,4.93
+league_bio,Ukrainian Women's League,258,1,0.39
+league_bio,WE League,307,15,4.89
+league_bio,WK League,195,2,1.03
+league_bio,Women's Premier Division Ireland,352,0,0.0
+league_bio,Women's Premiership Northern Ireland,265,12,4.53
+league_bio,Women's Super League England,296,293,98.99
+position_class,Defence,3088,782,25.32
+position_class,Goalkeeper,1149,292,25.41
+position_class,Midfield,3521,789,22.41
+position_class,Striker,2300,644,28.0
+age_group,21-25,3552,967,27.22
+age_group,26-30,2102,738,35.11
+age_group,31+,954,322,33.75
+age_group,Menores de 21,2864,469,16.38
+age_group,Sin edad,586,11,1.88
+foot_group,Ambas,294,136,46.26
+foot_group,Derecha,2030,1030,50.74
+foot_group,Izquierda,481,256,53.22
